@@ -1,0 +1,14 @@
+class Solution {
+    public int countDigits(int num) {
+        int count =0;
+        int original = num;
+        while(num!=0){
+            int s = num%10;
+            if(original%s==0){
+                count++;
+            }
+            num=num/10;
+        }
+        return count;
+    }
+}
